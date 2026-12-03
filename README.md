@@ -32,9 +32,9 @@ Full list: [docs/features.md](docs/features.md).
 
 ## Demo
 
-![Web app: a game at the 1200 level, with the move list and the gantry steps for the engine's capture](assets/web-game.png)
+![Web app: a game at the 1600 level, with the move list and the gantry steps for the engine's capture](assets/web-game.png)
 
-*A game against the 1200 level on the live site. The gantry panel shows the planned magnet path for the engine's last move: the captured bishop is carried off the board to a graveyard slot, then the knight moves in.*
+*A game against the 1600 level. The gantry panel shows the planned magnet path for the engine's last move: the captured knight is carried off the board to a graveyard slot, then the pawn moves in.*
 
 ![Web app: arrows and a circle drawn on the board](assets/web-annotations.png)
 
@@ -45,12 +45,12 @@ Phone app (in progress):
 <p>
   <img src="assets/mobile-home.png" width="280" alt="Phone app Home screen: choose colour and opponent rating from 400 to Max">
   &nbsp;
-  <img src="assets/mobile-play.png" width="280" alt="Phone app Play screen: a game against the 1200 level, with legal-move dots and the move list">
+  <img src="assets/mobile-play.png" width="280" alt="Phone app Play screen: a game against the 1600 level, with legal-move dots and the move list">
 </p>
 
-*Left: Home, where you pick your colour and an opponent rating from the 400–2200 + Max ladder. Right: Play, a game against the 1200 level with legal-move dots for the selected pawn. The "Connect to board" card is a placeholder.*
+*Left: Home, where you pick your colour and an opponent rating from the 400–2200 + Max ladder. Right: Play, a game against the 1600 level with legal-move dots for the selected pawn. The "Connect to board" card is a placeholder.*
 
-Web app screenshots were taken on 2026-12-03 from the live site. Phone app screenshots were taken the same day from the app's Expo web build in a phone-sized browser window, playing the live engine; they were not taken on a device. Still to capture: the Review screen with saved games (saved games are stored on the phone only, so they need a device) and the terminal game.
+All screenshots show the current design and were taken on 2026-12-03: the web app from a local build, the phone app from its Expo web build in a phone-sized browser window (not on a device). The engine's moves come from the live engine; White's moves were picked by the engine at a higher level to give a realistic game. Still to capture: the Review screen with saved games (saved games are stored on the phone only, so they need a device) and the terminal game.
 
 ## Architecture
 
