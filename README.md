@@ -32,12 +32,15 @@ Full list: [docs/features.md](docs/features.md).
 
 ## Demo
 
-No screenshots yet. Planned captures:
+![Web app: a game at the 1200 level, with the move list and the gantry steps for the engine's capture](assets/web-game.png)
 
-- [ ] Web app: game in progress, with move list and level picker
-- [ ] Web app: premove and arrow annotations
-- [ ] Phone app: Home (level ladder), Play and Review screens
-- [ ] Terminal game
+*A game against the 1200 level on the live site. The gantry panel shows the planned magnet path for the engine's last move: the captured bishop is carried off the board to a graveyard slot, then the knight moves in.*
+
+![Web app: arrows and a circle drawn on the board](assets/web-annotations.png)
+
+*Board annotations: right-drag draws arrows (an L-shaped arrow for a knight move), right-click circles a square, and modifier keys change the colour.*
+
+Screenshots taken on 2026-12-03 from the live web app. Still to capture: the phone app screens and the terminal game.
 
 ## Architecture
 
