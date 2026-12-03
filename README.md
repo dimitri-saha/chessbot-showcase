@@ -40,7 +40,17 @@ Full list: [docs/features.md](docs/features.md).
 
 *Board annotations: right-drag draws arrows (an L-shaped arrow for a knight move), right-click circles a square, and modifier keys change the colour.*
 
-Screenshots taken on 2026-12-03 from the live web app. Still to capture: the phone app screens and the terminal game.
+Phone app (in progress):
+
+<p>
+  <img src="assets/mobile-home.png" width="280" alt="Phone app Home screen: choose colour and opponent rating from 400 to Max">
+  &nbsp;
+  <img src="assets/mobile-play.png" width="280" alt="Phone app Play screen: a game against the 1200 level, with legal-move dots and the move list">
+</p>
+
+*Left: Home, where you pick your colour and an opponent rating from the 400–2200 + Max ladder. Right: Play, a game against the 1200 level with legal-move dots for the selected pawn. The "Connect to board" card is a placeholder.*
+
+Web app screenshots were taken on 2026-12-03 from the live site. Phone app screenshots were taken the same day from the app's Expo web build in a phone-sized browser window, playing the live engine; they were not taken on a device. Still to capture: the Review screen with saved games (saved games are stored on the phone only, so they need a device) and the terminal game.
 
 ## Architecture
 
